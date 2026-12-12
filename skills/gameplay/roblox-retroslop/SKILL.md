@@ -10,6 +10,13 @@ sources:
   - https://devforum.roblox.com/t/roblox-classic-building-guide/3297677
   - https://devforum.roblox.com/t/fusion-of-classic-and-modern-style/3231203
   - https://devforum.roblox.com/t/an-archive-of-robloxs-classic-faces-and-heads/4307639
+  - https://devforum.roblox.com/t/latest-studbuild-showcase-super-duper-retroslop/4208465
+  - https://devforum.roblox.com/t/wizard-tower-stud-style-feedback-needed/3667597
+  - https://devforum.roblox.com/t/classic-style-stud-trees/4174172
+  - https://devforum.roblox.com/t/any-advice-on-this-classic-roblox-build/3408413
+  - https://devforum.roblox.com/t/feedback-on-my-games-environment/2945642
+  - https://devforum.roblox.com/t/how-do-you-capture-an-authentic-classic-roblox-vibe-without-feeling-like-retro-slop/4997592
+  - https://devforum.roblox.com/t/how-do-you-build-like-this/3152921
 ---
 
 # Classic-Roblox Style ("retroslop", studbuild, meshbuild)
@@ -18,11 +25,14 @@ sources:
 
 Modelling in the 2007-2012 Roblox look with modern polish: bricks and plates on the stud grid, the classic palette, native stud surfaces, meshbuilding (any old hat, gear, food or weapon mesh used as a shape), classic faces, and a saved library of finished pieces. Not animation. Lighting engine and post effects: `roblox-building`; budgets: `roblox-performance`; Studio tools: `roblox-studio-mcp`.
 
-"Verified" = built and screenshotted in Studio, 2026-12-12. IDs and kits: [references/ids.md](references/ids.md).
+"Verified" = built and screenshotted in Studio, 2026-12-12. "Seen" = read off other builders' work at 4x zoom. IDs and kits: [references/ids.md](references/ids.md). Strong builds: [references/builds.md](references/builds.md).
 
 ## Traps
 
-- **Front-page cash-grab look** -> stud texture on every face. Studs go on the few surfaces a player reads as "toy": grass tops, path tiles, canopy undersides (Inlet). Walls, trunks, water, props stay smooth. Silhouette, palette and light carry the style.
+- **Front-page cash-grab look** -> one stud texture on every face of flat boxes: the critique DevForum repeats most. Default: studs on tops, Inlet on undersides, the rest smooth. Strong builders do texture walls, but only with **relief** (posts, rails, brackets, recessed windows) and a surface per material: Weld lattice on timber and paving, Inlet on cloth, studs on ground (seen).
+- **Flat wall or cliff** -> nothing stands proud of it. Wall: recessed back, then columns and brackets, a heavier base and cornice, all in one colour. Cliff: tall smooth columns or wedges of uneven depth, studs on top only (seen).
+- **"Too bright, oversaturated"** -> a common critique, greens above all (seen). From §5, lower `ExposureCompensation` and Saturation, then the ground colour.
+- **Land stops dead at the water** -> add a beach, rocks, small islands and haze (seen).
 - **Studs don't show** -> `SurfaceType` Studs/Inlet/Universal/Weld/Glue draw only on `Material.Plastic`, never `SmoothPlastic` (verified). Kit meshes are SmoothPlastic.
 - **A colour comes out grey** -> `BrickColor.new` with a misspelt name silently returns Medium stone grey (verified). Classic names are abbreviated: `Br. yellowish green`, `Reddish brown`. Read colours back.
 - **Checkerboard ground** -> neighbouring classic colours mixed tile by tile; the palette's steps are big. Vary height (plate 0.4 vs 0.8) on ~15% of tiles; for subtle hue nudge `Color` 3-5%.
@@ -48,7 +58,7 @@ Modelling in the 2007-2012 Roblox look with modern polish: bricks and plates on 
 
 ## Review checklist
 
-- Studs on more than ~30% of visible surfaces -> strip to tops and undersides.
+- Studs on more than ~30% of visible surfaces, with no relief -> strip to tops and undersides, or build the relief.
 - Any piece recognisable as its source mesh at a glance -> bury its end, swap the mesh, recolour.
 - Gaps between pieces, or far more pieces than the outline needs -> overlap by a third, then cut count.
 - Colours outside the scene's 5-8 -> remap. Flat noon light -> §5.
@@ -59,8 +69,10 @@ Modelling in the 2007-2012 Roblox look with modern polish: bricks and plates on 
 Classic geometry, modern light:
 1. **Bricks and plates** on the stud grid; terrain is stacked bricks, never smooth Terrain.
 2. **Classic palette**, 5-8 colours per scene, one accent.
-3. **Meshbuilding** for every organic shape: foliage, rocks, crystals, clouds, curves.
+3. **Meshbuilding** for organic shapes: foliage, rocks, crystals, clouds, curves.
 4. **Modern polish**: low sun, haze, bloom, sun rays, grading, Neon lamps with lights, particles, day and night.
+
+Order: big blocks, mid blocks, small blocks until no long straight edge is left, wedges, surfaces, meshes last. Dense relief costs parts (a known showcase lists 129k+): put it where players stand, and repeat modules.
 
 ## 2. Surfaces
 
