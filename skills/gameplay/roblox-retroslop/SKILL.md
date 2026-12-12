@@ -29,8 +29,8 @@ Modelling in the 2007-2012 Roblox look with modern polish: bricks and plates on 
 
 ## Traps
 
-- **Front-page cash-grab look** -> one stud texture on every face of flat boxes: the critique DevForum repeats most. Default: studs on tops, Inlet on undersides, the rest smooth. Strong builders do texture walls, but only with **relief** (posts, rails, brackets, recessed windows) and a surface per material: Weld lattice on timber and paving, Inlet on cloth, studs on ground (seen).
-- **Flat wall or cliff** -> nothing stands proud of it. Wall: recessed back, then columns and brackets, a heavier base and cornice, all in one colour. Cliff: tall smooth columns or wedges of uneven depth, studs on top only (seen).
+- **Front-page cash-grab look** -> one stud texture on every face of flat boxes: the critique DevForum repeats most. Studs on tops, Inlet on undersides; walls, trunks and props stay smooth. Silhouette, palette and light carry the style.
+- **Copying a showcase's detail** -> famous studbuilds are maximalist on purpose: detail is their goal. Don't aim for it unless asked. Keep shapes few and large, and borrow one idea at a time: a recessed window, a heavier base, a cliff of uneven columns.
 - **"Too bright, oversaturated"** -> a common critique, greens above all (seen). From §5, lower `ExposureCompensation` and Saturation, then the ground colour.
 - **Land stops dead at the water** -> add a beach, rocks, small islands and haze (seen).
 - **Studs don't show** -> `SurfaceType` Studs/Inlet/Universal/Weld/Glue draw only on `Material.Plastic`, never `SmoothPlastic` (verified). Kit meshes are SmoothPlastic.
@@ -58,7 +58,8 @@ Modelling in the 2007-2012 Roblox look with modern polish: bricks and plates on 
 
 ## Review checklist
 
-- Studs on more than ~30% of visible surfaces, with no relief -> strip to tops and undersides, or build the relief.
+- Studs on more than ~30% of visible surfaces -> strip to tops and undersides.
+- A detail that doesn't change the silhouette or read from play distance -> remove it.
 - Any piece recognisable as its source mesh at a glance -> bury its end, swap the mesh, recolour.
 - Gaps between pieces, or far more pieces than the outline needs -> overlap by a third, then cut count.
 - Colours outside the scene's 5-8 -> remap. Flat noon light -> §5.
@@ -72,7 +73,7 @@ Classic geometry, modern light:
 3. **Meshbuilding** for organic shapes: foliage, rocks, crystals, clouds, curves.
 4. **Modern polish**: low sun, haze, bloom, sun rays, grading, Neon lamps with lights, particles, day and night.
 
-Order: big blocks, mid blocks, small blocks until no long straight edge is left, wedges, surfaces, meshes last. Dense relief costs parts (a known showcase lists 129k+): put it where players stand, and repeat modules.
+Order: big blocks, mid blocks, a few small ones where an edge looks too straight, wedges, surfaces, meshes last. Stop when the shape reads.
 
 ## 2. Surfaces
 

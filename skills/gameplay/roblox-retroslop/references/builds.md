@@ -1,5 +1,9 @@
 # Studied builds: what strong studbuilds do
 
+**Not a target.** Most of these are showcases in a maximalist style, where as much detail as possible
+is the goal. They are here for single ideas. The default stays simple (SKILL.md): few large shapes,
+mostly smooth faces.
+
 Looked at on 2026-12-12: DevForum screenshots and TikTok video frames, most at 4x zoom. "Seen" means
 read off the images, not rebuilt or measured in Studio. Surface names are matched by eye to the
 native patterns (ids.md). Use these as references; don't copy a builder's map.
@@ -21,7 +25,8 @@ native patterns (ids.md). Use these as references; don't copy a builder's map.
 
 1. A base plate and one big block, untextured, in the final colour.
 2. A few mid-size blocks overlapping it at different heights.
-3. Small blocks along the steps and edges until no long straight edge is left.
+3. Small blocks along the steps and edges. The tutorial breaks up every long edge; a simple build
+   needs only a few.
 4. Some wedges, so it isn't all boxes.
 5. Stud textures, only now.
 6. Mesh decoration last: grass tufts, flowers.
@@ -41,8 +46,8 @@ Feedback under these and similar threads, by how often it came up:
   characters ([thread](https://devforum.roblox.com/t/how-do-you-capture-an-authentic-classic-roblox-vibe-without-feeling-like-retro-slop/4997592)).
 
 The builders split into two looks. **Era-faithful** (2006-2016) avoids colour correction, modern
-studs and heavy detail. **Modern studbuild** (Yachemon, qaeic, moss) uses dense relief and strong
-light. Pick one per project: advice for the first reads as wrong for the second.
+studs and heavy detail. **Maximalist studbuild** (Yachemon, qaeic, moss) uses dense relief and strong
+light. Ask which a project wants; without an answer, build simple.
 
 ## Cost
 
