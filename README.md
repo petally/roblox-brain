@@ -8,11 +8,11 @@
 
 <img src="assets/hero-dark.png" alt="roblox-brain v3: Roblox skills for your coding agent. Tasks fully passed on 85 real Roblox cases with Claude Opus 5.5: 52% with no skills, 61% with v2, 79% with v3. Install with npx skills add TabooHarmony/roblox-brain" width="100%">
 
-[Quick start](#quick-start) · [Skills](#skills-23) · [Roblox Assistant](#roblox-assistant) · [Upgrading from v2](#upgrading-from-v2) · [Benchmarks](#benchmarks)
+[Quick start](#quick-start) · [Skills](#skills-24) · [Roblox Assistant](#roblox-assistant) · [Upgrading from v2](#upgrading-from-v2) · [Benchmarks](#benchmarks)
 
 </div>
 
-Coding agents write decent Luau from memory, then walk into the same Roblox traps: an API that changed last month, a limit they misremember, a default that differs on phones. `roblox-brain` holds only those facts, in 23 short skill files.
+Coding agents write decent Luau from memory, then walk into the same Roblox traps: an API that changed last month, a limit they misremember, a default that differs on phones. `roblox-brain` holds only those facts, in 24 short skill files.
 
 > [!IMPORTANT]
 > **Already on v2?**
@@ -76,9 +76,9 @@ Inspect the game tree, edit scripts, run Luau, playtest, capture screenshots and
 
 </details>
 
-<a id="skills-23"></a>
+<a id="skills-24"></a>
 
-## 📚 Skills (23)
+## 📚 Skills (24)
 
 <img src="assets/skills-dark.png" alt="The 23 skills in four libraries. Core (6): luau, architecture, networking, security, data, performance. Gameplay (9): building, physics, npc-ai, camera, input, ui, animation-vfx, audio, text. Design (3): growth, analytics, monetization. Tools (5): studio-mcp, tooling, cloud, debugging, publish-checklist." width="100%">
 
@@ -108,6 +108,7 @@ Inspect the game tree, edit scripts, run Luau, playtest, capture screenshots and
 | Skill | Covers |
 | :-- | :-- |
 | `roblox-building` | Z-fighting, gaps, map collision, store assets, lighting, post effects |
+| `roblox-retroslop` | Classic-Roblox studbuild and meshbuild: studs, old meshes, faces, a saved library |
 | `roblox-physics` | Ragdolls, network ownership, raycasts and contact cost |
 | `roblox-npc-ai` | `MoveTo` timeout, path limits, links, the cost of many NPCs |
 | `roblox-camera` | Occlusion, screen and viewport rays, recoil drift, follow lag |
