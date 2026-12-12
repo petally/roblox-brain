@@ -27,17 +27,6 @@ Modelling in the 2007-2012 Roblox look: bricks and plates, the classic palette, 
 
 This file is engine facts and a method, with no per-prop recipes on purpose: your own eye on the real meshes beats a recipe. "Verified" = checked in Studio, 2026-12-12. "Bake-off" = one tree built three ways the same day and judged blind by the owner: small evidence, so treat it as a lean. Everything unmarked is judgement: break it when the build looks better for it.
 
-## 1. Method, for any prop
-
-1. **Look before choosing.** Clone 10-20 candidate meshes into a row beside an R6 figure, capture once, choose by eye. Names and sizes don't show what a mesh looks like. (Bake-off: the best tree started this way; the worst went straight to a mesh named in a recipe.)
-2. **Prefer a mesh that already carries the detail.** If the kit has one that reads as the thing or its texture (leaves, bark, rock), use it big. Abstract kitbashing is for shapes the kit doesn't have.
-3. **Match the character.** Curved, soft meshes for living and round things; flat, hard ones for built and sharp things. Flat slices fanned into a round crown read as sharp, blocky and childish (bake-off).
-4. **Silhouette first, few large pieces.** Get the outline right at play distance, with clear big masses. Fill gaps with one larger, darker piece behind, not with more small ones. A piece that doesn't change the outline or the read from play distance goes. (Bake-off: 8 pieces beat 16 and 38; the 16 looked good but over-detailed for a prop.)
-5. **Separate masses by shade,** not by more geometry: a lighter top over a darker underside is often enough.
-6. **Adjust in place,** one thing at a time, and look again from play distance, up close, behind and below. Stop when it reads.
-
-A showcase asks for more detail than a game prop; build simple unless told otherwise.
-
 ## Traps
 
 - **Studs don't show** -> `SurfaceType` Studs/Inlet/Universal/Weld/Glue draw only on `Material.Plastic`, never `SmoothPlastic` (verified). Kit meshes are SmoothPlastic.
@@ -65,6 +54,17 @@ A showcase asks for more detail than a game prop; build simple unless told other
 | `Lighting.LightingStyle` | `Soft` (flat retro) or `Realistic`; script-writable in Studio (verified). Era-faithful grading: `ColorGradingEffect.TonemapperPreset = Retro` |
 
 Scenes: a small shared palette with one accent, terrain from stacked bricks, low sun and some haze. Don't change a project's lighting to flatter one prop.
+
+## 1. Method, for any prop
+
+1. **Look before choosing.** Clone 10-20 candidate meshes into a row beside an R6 figure, capture once, choose by eye. Names and sizes don't show what a mesh looks like. (Bake-off: the best tree started this way; the worst went straight to a mesh named in a recipe.)
+2. **Prefer a mesh that already carries the detail.** If the kit has one that reads as the thing or its texture (leaves, bark, rock), use it big. Abstract kitbashing is for shapes the kit doesn't have.
+3. **Match the character.** Curved, soft meshes for living and round things; flat, hard ones for built and sharp things. Flat slices fanned into a round crown read as sharp, blocky and childish (bake-off).
+4. **Silhouette first, few large pieces.** Get the outline right at play distance, with clear big masses. Fill gaps with one larger, darker piece behind, not with more small ones. A piece that doesn't change the outline or the read from play distance goes. (Bake-off: 8 pieces beat 16 and 38; the 16 looked good but over-detailed for a prop.)
+5. **Separate masses by shade,** not by more geometry: a lighter top over a darker underside is often enough.
+6. **Adjust in place,** one thing at a time, and look again from play distance, up close, behind and below. Stop when it reads.
+
+A showcase asks for more detail than a game prop; build simple unless told otherwise.
 
 ## 2. Meshes and IDs
 
