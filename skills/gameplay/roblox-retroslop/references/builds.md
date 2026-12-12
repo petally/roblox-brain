@@ -1,8 +1,7 @@
 # Studied builds: what strong studbuilds do
 
-**Not a target.** Most of these are showcases in a maximalist style, where as much detail as possible
-is the goal. They are here for single ideas. The default stays simple (SKILL.md): few large shapes,
-mostly smooth faces.
+**For inspiration, not for building.** Most of these are showcases in a maximalist style, where as much
+detail as possible is the goal. Nothing here was tested against building without it.
 
 Looked at on 2026-12-12: DevForum screenshots and TikTok video frames, most at 4x zoom. "Seen" means
 read off the images, not rebuilt or measured in Studio. Surface names are matched by eye to the

@@ -2,6 +2,17 @@
 
 All notable changes to `roblox-brain` are documented here.
 
+## [Unreleased]
+
+### Changed
+
+- `roblox-retroslop` cut to engine facts plus a general method. In a blind bake-off (one tree, three builders, the
+  owner judging) the builder without the skill won, the skill as it was came second (good, but over-detailed) and a
+  version with a more specific tree recipe came last. Gone: the per-prop recipe table, the numeric rules for overlap,
+  variation and counts, the ground/lamp/lighting recipes. New: look at the meshes in a line-up before choosing, and
+  save pieces as short build scripts. `references/` are look-ups now, not required reading. One tree per version is
+  small evidence. The new version hasn't been tested yet: that takes a different kind of prop.
+
 ## [3.0.1] - 2026-12-02
 
 ### Fixed
