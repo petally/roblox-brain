@@ -25,18 +25,19 @@ sources:
 
 Modelling in the 2007-2012 Roblox look: bricks and plates, the classic palette, native stud surfaces, and meshbuilding (any old hat, gear, food or weapon mesh used as a shape). Lighting engine and post effects: `roblox-building`; budgets: `roblox-performance`; Studio tools: `roblox-studio-mcp`.
 
-This file is engine facts and a method, with no per-prop recipes on purpose: your own eye on the real meshes beats a recipe. "Verified" = checked in Studio, 2026-12-12. "Bake-off" = one tree built three ways the same day and judged blind by the owner: small evidence, so treat it as a lean. Everything unmarked is judgement: break it when the build looks better for it.
+This file is engine facts and a method, with no per-prop recipes on purpose: your own eye on the real meshes beats a recipe. "Verified" = checked in Studio, 2026-12-12. "Bake-off" = a tree, a bench, a streetlight and a stop sign, each built three ways and judged blind by the owner: small evidence, so treat it as a lean. Everything unmarked is judgement: break it when the build looks better for it.
 
 ## Traps
 
 - **Studs don't show** -> `SurfaceType` Studs/Inlet/Universal/Weld/Glue draw only on `Material.Plastic`, never `SmoothPlastic` (verified). Kit meshes are SmoothPlastic.
+- **Studs where you didn't want them** -> `Instance.new("Part")` starts with Studs on top and Inlet below, so a cylinder pole gets a studded stripe. Set both to Smooth, then stud only what should have them (verified).
 - **Colour comes out grey** -> `BrickColor.new` with a misspelt name silently returns Medium stone grey (verified). Classic names are abbreviated: `Br. yellowish green`.
 - **Cash-grab look** -> one stud texture on every face of flat boxes: the critique DevForum repeats most. Studs on tops, Inlet on undersides, the rest mostly smooth.
 - **Too bright or oversaturated** -> greens above all; White and Light stone grey bloom on large areas. Lower the colour before touching the lighting.
 - **A mesh reads as what it was** -> its identifying end shows (a crossguard, a handle, a crust). Bury it or swap the mesh; stretching doesn't hide it (verified).
 - **Gaps** -> pieces placed side by side. Overlap them, and check from below.
 - **Transparent meshbuild looks broken** -> inner geometry shows. Keep it opaque; use Neon or colour for glow.
-- **First capture shows nothing** -> meshes still loading: wait a few seconds and capture again (seen).
+- **First capture misses meshes or SurfaceGui text** -> still loading: wait a few seconds and capture again, closer, before "fixing" anything (seen).
 - **Wrong scale** -> classic figures are 5 studs tall: keep one in frame.
 - **Store "stud tree" models** -> mostly re-uploads from throwaway accounts: untrusted, read every script (`roblox-building`).
 - **Meme faces** -> Trollface and the like are copyrighted and enforced. Use Roblox's catalog faces.
@@ -59,7 +60,7 @@ Scenes: a small shared palette with one accent, terrain from stacked bricks, low
 
 1. **Look before choosing.** Clone 10-20 candidate meshes into a row beside an R6 figure, capture once, choose by eye. Names and sizes don't show what a mesh looks like. (Bake-off: the best tree started this way; the worst went straight to a mesh named in a recipe.)
 2. **Prefer a mesh that already carries the detail.** If the kit has one that reads as the thing or its texture (leaves, bark, rock), use it big. Abstract kitbashing is for shapes the kit doesn't have.
-3. **Match the character.** Curved, soft meshes for living and round things; flat, hard ones for built and sharp things. Flat slices fanned into a round crown read as sharp, blocky and childish (bake-off).
+3. **Match the character.** Curved, soft meshes for living and round things; flat, hard ones for built and sharp things. Built things are mostly plain Parts, with a mesh only where a curve or taper needs one (bake-off: the best bench and stop sign used none, the best streetlight 4 in 10 pieces). Flat slices fanned into a round crown read as sharp, blocky and childish (bake-off).
 4. **Silhouette first, few large pieces.** Get the outline right at play distance, with clear big masses. Fill gaps with one larger, darker piece behind, not with more small ones. A piece that doesn't change the outline or the read from play distance goes. (Bake-off: 8 pieces beat 16 and 38; the 16 looked good but over-detailed for a prop.)
 5. **Separate masses by shade,** not by more geometry: a lighter top over a darker underside is often enough.
 6. **Adjust in place,** one thing at a time, and look again from play distance, up close, behind and below. Stop when it reads.

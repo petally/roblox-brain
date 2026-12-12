@@ -12,7 +12,12 @@ All notable changes to `roblox-brain` are documented here.
   numeric rules for overlap, variation and counts. Gone on judgement alone, not tested: the ground, lamp and
   lighting recipes (they are in ef3cbb6). New: look at the meshes in a line-up before choosing, and
   save pieces as short build scripts. `references/` are look-ups now, not required reading. One tree per version is
-  small evidence. The new version hasn't been tested yet: that takes a different kind of prop.
+  small evidence.
+- Second round (bench, streetlight, stop sign; no skill, old skill, new skill): the new version won the bench, the
+  old one the streetlight and the stop sign, and the owner also liked the old one's bench and the no-skill
+  streetlight. The props were too simple to separate the versions, so this doesn't show that the short version is
+  better, or that either beats no skill. Added from it: a new Part's default studs, late SurfaceGui text in
+  captures, and plain Parts first for built things.
 
 ## [3.0.1] - 2026-12-02
 
