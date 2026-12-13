@@ -63,7 +63,7 @@ Scenes: a small shared palette with one accent, terrain from stacked bricks, low
 3. **Match the character.** Curved, soft meshes for living and round things; flat, hard ones for built and sharp things. Built things are mostly plain Parts, with a mesh only where a curve or taper needs one (bake-off: the best bench and stop sign used none, the best streetlight 4 in 10 pieces). Flat slices fanned into a round crown read as sharp, blocky and childish (bake-off).
 4. **Silhouette first, few large pieces.** Get the outline right at play distance, with clear big masses. Fill gaps with one larger, darker piece behind, not with more small ones. A piece that doesn't change the outline or the read from play distance goes. (Bake-off: 8 pieces beat 16 and 38; the 16 looked good but over-detailed for a prop.)
 5. **Separate masses by shade,** not by more geometry: a lighter top over a darker underside is often enough.
-6. **Adjust in place,** one thing at a time, and look again from play distance, up close, behind and below. Stop when it reads.
+6. **Adjust in place,** one thing at a time, and look again from play distance, up close, behind and below. Judge detail zoomed in about 4x on a capture (the owner's practice): a play-distance frame hides gaps, misaligned pieces and flat spots that the zoom shows. Stop when it reads.
 
 A showcase asks for more detail than a game prop; build simple unless told otherwise.
 
