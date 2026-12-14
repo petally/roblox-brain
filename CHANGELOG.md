@@ -4,6 +4,12 @@ All notable changes to `roblox-brain` are documented here.
 
 ## [Unreleased]
 
+### Added
+
+- `roblox-classic-ui`: the 2007-2014 client's and games' UI by era (dated against archive.org footage, Wayback
+  captures and Roblox's 2014 Core-Scripts), the values Super Nostalgia Zone uses, the legacy Button and Frame presets,
+  font mappings, and how to extend an era to screens it never had. Untested against no skill.
+
 ### Changed
 
 - `roblox-retroslop` cut to engine facts plus a general method. In a blind bake-off (one tree, three builders, the
