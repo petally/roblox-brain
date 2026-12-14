@@ -31,6 +31,7 @@ This file is engine facts and a method, with no per-prop recipes on purpose: you
 
 - **Studs don't show** -> `SurfaceType` Studs/Inlet/Universal/Weld/Glue draw only on `Material.Plastic`, never `SmoothPlastic` (verified). Kit meshes are SmoothPlastic.
 - **Studs where you didn't want them** -> `Instance.new("Part")` starts with Studs on top and Inlet below, so a cylinder pole gets a studded stripe. Set both to Smooth, then stud only what should have them (verified).
+- **Half studs at an edge** -> a studded face not sized in whole studs cuts studs off along its sides: reads as careless at once (owner's note, 2026-12-14). Size studded faces in whole studs; never rescale a stud texture (`StudsPerTile`, a mesh's texture) to fit. Fix the part, or take the studs off that face. Check a close-up capture.
 - **Colour comes out grey** -> `BrickColor.new` with a misspelt name silently returns Medium stone grey (verified). Classic names are abbreviated: `Br. yellowish green`.
 - **Cash-grab look** -> one stud texture on every face of flat boxes: the critique DevForum repeats most. Studs on tops, Inlet on undersides, the rest mostly smooth.
 - **Too bright or oversaturated** -> greens above all; White and Light stone grey bloom on large areas. Lower the colour before touching the lighting.
