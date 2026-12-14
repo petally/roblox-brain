@@ -65,7 +65,7 @@ SmoothPlastic). Sized one per stud, so they scale with the part:
 | Studs | square raised studs | grass tops, LEGO-like plates (video 2's grass) |
 | Inlet | square holes | undersides, ceilings, canopy bottoms |
 | Universal | studs + inlets checker | tech floors, panels |
-| Weld / Glue | an X per stud, tiling into a diamond lattice | water and ice (transparent blue), metal plate, leaves |
+| Weld / Glue | Weld: one diagonal groove per stud, an X every 2x2, tiling into a diamond lattice | water and ice (transparent blue), metal plate, leaves |
 | Hinge / Motor | a yellow hinge pin | never, except as a joke prop |
 
 ## Texture studs (any material, any colour)
