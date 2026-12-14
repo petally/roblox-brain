@@ -1590,3 +1590,48 @@ entries:
     class: CollectionService
     member: CreateCollection
   verified: 2026-11-29
+- id: classic-ui-buttonstyle-presets-exist
+  claim: GuiButton.Style presets RobloxButtonDefault and RobloxButton still exist
+  files:
+  - path: skills/gameplay/roblox-classic-ui/SKILL.md
+  check:
+    type: enum_item_exists
+    enum: ButtonStyle
+    item: RobloxButtonDefault
+  verified: 2026-12-14
+- id: classic-ui-framestyle-round-exists
+  claim: Frame.Style preset RobloxRound still exists
+  files:
+  - path: skills/gameplay/roblox-classic-ui/SKILL.md
+  check:
+    type: enum_item_exists
+    enum: FrameStyle
+    item: RobloxRound
+  verified: 2026-12-14
+- id: classic-ui-resampler-pixelated-exists
+  claim: Enum.ResamplerMode.Pixelated scales images with hard pixels
+  files:
+  - path: skills/gameplay/roblox-classic-ui/SKILL.md
+  check:
+    type: enum_item_exists
+    enum: ResamplerMode
+    item: Pixelated
+  verified: 2026-12-14
+- id: classic-ui-imagelabel-resamplemode-exists
+  claim: ImageLabel.ResampleMode sets how an image is scaled
+  files:
+  - path: skills/gameplay/roblox-classic-ui/SKILL.md
+  check:
+    type: property_exists
+    class: ImageLabel
+    property: ResampleMode
+  verified: 2026-12-14
+- id: classic-ui-font-cartoon-exists
+  claim: Enum.Font.Cartoon is the nearest built-in to 2007-09 comic text
+  files:
+  - path: skills/gameplay/roblox-classic-ui/SKILL.md
+  check:
+    type: enum_item_exists
+    enum: Font
+    item: Cartoon
+  verified: 2026-12-14

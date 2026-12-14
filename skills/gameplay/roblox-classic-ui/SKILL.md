@@ -5,8 +5,8 @@ when_to_use: "Also for 'make the UI look like old Roblox', a retro HUD that stil
 last_reviewed: 2026-12-14
 sources:
   - original
-  - https://github.com/Roblox/Core-Scripts
-  - https://github.com/MaximumADHD/Super-Nostalgia-Zone
+  - https://raw.githubusercontent.com/Roblox/Core-Scripts/master/README.md
+  - https://raw.githubusercontent.com/MaximumADHD/Super-Nostalgia-Zone/main/README.md
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/Font.yaml
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/ButtonStyle.yaml
   - https://raw.githubusercontent.com/Roblox/creator-docs/main/content/en-us/reference/engine/enums/FrameStyle.yaml
@@ -29,14 +29,15 @@ Legend: "dated" = seen in two independent dated sources (archive.org footage, Wa
 ## Traps
 
 - **Looks modern despite the palette** -> rounded corners over a few px, Gotham or Builder Sans, gradients, drop shadows, circular icons, badges. None existed in the era; one of them gives it away.
+- **Too big and too boxed for the era** -> 2012 games' HUDs were small and sparse: text about 11-14 px, the player list bare white names with no panel, a thin bottom bar (seen in dated 2012 frames). A modern-sized HUD in era colours still reads modern; shrink it and drop panels where text alone reads.
 - **Eras mixed on one screen** -> a 2007 grey player list beside a 2013 black hotbar. Pick one era (table below) and keep every element in it.
 - **Recreating from memory** -> memory blends 2008-2016 and the 2015-20 topbar. Check against a dated frame (§3); many "classic" recreations and thumbnails are 2015+ UI.
-- **Arial doesn't look like Arial** -> `Enum.Font.Arial`/`ArialBold` are removed and map to Arimo (docs), which keeps Arial's shapes closely enough. `Legacy` maps to LegacyArial, a separate face; the 2010-14 client used Arial (Core-Scripts).
+- **Arial doesn't look like Arial** -> `Enum.Font.Arial`/`ArialBold` are removed and map to Arimo (docs), which looks close to Arial (by eye, not measured). `Legacy` maps to LegacyArial, a separate face; the 2010-14 client used Arial (Core-Scripts).
 - **Comic text wrong for 2007-09** -> `Enum.Font.Cartoon` (now Comic Neue Angular, docs) is the nearest built-in to the era's comic-shaped text (SNZ uses it throughout).
-- **Pixel caps (the 2011-13 HEALTH label) come out blurred** -> it was an image. Make it an image too, and set `ResampleMode = Enum.ResamplerMode.Pixelated` on the ImageLabel so scaling keeps hard pixels (docs: ResamplerMode).
+- **Pixel caps (the 2011-13 HEALTH label) come out blurred** -> it was an image. Make it an image too, and set `ResampleMode = Enum.ResamplerMode.Pixelated` on the ImageLabel so scaling keeps hard pixels (docs: ResamplerMode; set on an ImageLabel in Studio, 2026-12-14).
 - **Building 2012-14 buttons by hand** -> `GuiButton.Style` and `Frame.Style` presets still exist: `RobloxButton` (black, grey border), `RobloxButtonDefault` (black, red border), `RobloxRoundButton`, `RobloxRound`/`RobloxSquare` frames. Roblox's own 2014 Game Menu and backpack were built from them. The docs call them legacy, not deprecated.
 - **Hint and Message** -> the classes are deprecated (docs). Rebuild as TextLabels with the values in §2.
-- **The topbar sits over a retro screen** -> the Roblox menu button can't be removed. Leave its space clear (`roblox-ui`) rather than fighting it; hide the default PlayerList, Health, Backpack and Chat with `StarterGui:SetCoreGuiEnabled` when replacing them.
+- **The topbar sits over a retro screen** -> the Roblox menu button can't be removed (unverified; every recreation shows it). Leave its space clear (`roblox-ui`) rather than fighting it; hide the default PlayerList, Health, Backpack and Chat with `StarterGui:SetCoreGuiEnabled` when replacing them.
 - **Ammo, shop or stamina "from the era"** -> the engine never drew them, and no dated game shop was found. Build them in the era's vocabulary (§1, Extending).
 - **Loose recreation code dropped in** -> Super Nostalgia Zone is MPL-2.0 (credit, publish changes to its files); Core-Scripts' 2014 tree has no licence file. Copy values and layout freely, code only under the licence.
 
