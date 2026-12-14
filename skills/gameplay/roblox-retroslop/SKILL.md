@@ -49,7 +49,7 @@ This file is engine facts and a method, with no per-prop recipes on purpose: you
 |---|---|
 | Classic part steps | Brick 1 x 1.2 x 1, Plate Y 0.4, X/Z whole studs |
 | Native surface pattern | one stud per stud of face; scales with the part |
-| `Weld`/`Glue` surface | Weld: one diagonal groove per stud, so its X is 2x2 studs: a whole-stud face cuts no groove, but an odd side ends in half an X (verified); tiles into a lattice: reads as water or ice on transparent blue Plastic |
+| `Weld`/`Glue` surface | Weld: one diagonal groove per stud, so its X is 2x2 studs: a whole-stud face cuts no groove, but an odd side ends in half an X (verified); prefer whole tiles, so even sides (owner's note, 2026-12-14); tiles into a lattice: reads as water or ice on transparent blue Plastic |
 | Draw calls | copies sharing a `MeshContent` and material (no texture) batch; colour is free. Repeating one mesh is cheaper than mixing many |
 | R6 figure | head 2x1x1, torso 2x2x1, limbs 1x2x1 |
 | Faces | a catalog face id is not an image id: resolve with `InsertService:LoadAsset` |
