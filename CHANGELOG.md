@@ -24,6 +24,13 @@ All notable changes to `roblox-brain` are documented here.
   streetlight. The props were too simple to separate the versions, so this doesn't show that the short version is
   better, or that either beats no skill. Added from it: a new Part's default studs, late SurfaceGui text in
   captures, and plain Parts first for built things.
+- `roblox-studio-mcp` and `roblox-performance` follow the 2026-12-16 Studio update (Studio 0.751): full frame
+  rate while an agent works, until 30 s after its last call (30 min in a playtest), so the ~1/4-rate throttle now
+  applies only to an idle agent or a human in an unfocused Studio; MCP edits during a playtest; permissions on the
+  Start Page with `get_permissions` and `request_permission_change` (request a missing scope, never work around
+  it); `list_place`, `open_place`, `close_place`; save limits. `get_permissions`, `list_place`'s Start Page refusal
+  and Edit at ~60 FPS during an agent call verified in Studio 2026-12-17; playtest frame rate and the 30 s drop not
+  yet.
 
 ## [3.0.1] - 2026-12-02
 

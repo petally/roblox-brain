@@ -2,7 +2,7 @@
 name: roblox-performance
 description: "Use when profiling, fixing or reviewing Roblox performance: lag, low FPS, memory, crashes on phones, load time, streaming."
 when_to_use: "Also when the game stutters or hitches, phones overheat or crash, crash rate is high, a mesh budget is full, Studio feels laggy, load is slow, server heartbeat drops, or numbers from Studio don't match the live game."
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-17
 sources:
   - original
   - https://create.roblox.com/docs/en-us/performance-optimization/microprofiler
@@ -15,6 +15,7 @@ sources:
   - https://create.roblox.com/docs/workspace/streaming/slim
   - https://create.roblox.com/docs/scripting/transparent-batching
   - https://luau.org/performance
+  - https://devforum.roblox.com/t/studio-updates-better-studio-performance-and-new-mcp-capabilities/5035671
 ---
 
 # Roblox Performance
@@ -28,7 +29,7 @@ Frame time, memory, crashes, load time or streaming. With the Studio MCP, also l
 ## Traps (symptom -> cause -> fix)
 
 - Studio hitches but a live game feels smooth -> Studio solo runs server and client in **one process**, so client frames include server work. Profile a local server + 1 client, then confirm on a **published client on a phone** (rendering, memory) (§1).
-- Unattended or agent-driven playtest reads ~15 FPS -> Studio throttles an unfocused client (idle p50 ~66.7 ms). Void captures whose idle p50 isn't ~16.7 ms; compare per-action CPU instead (§1).
+- Unattended or human-driven background playtest reads ~15 FPS -> Studio throttles an unfocused window to ~1/4 rate (idle p50 ~66.7 ms). Since Studio 0.751 an MCP agent's calls keep full rate until 30 s after the last one (30 min in a playtest; Edit ~60 FPS, Studio-verified 2026-12-17). Void captures whose idle p50 isn't ~16.7 ms; compare per-action CPU instead (§1).
 - "Mesh budget is full", later builds (even map chunks) fail -> runtime-built mesh memory (`EditableMesh`, `CreateMeshPartAsync`) counts against a per-device budget (lower on mobile) **for as long as the objects exist**. Spreading builds over time does not help; the total does. Build lazily on use, keep a small LRU, free the rest; upload fixed models as mesh assets to avoid the runtime cost (§2).
 - Client physics 8 -> 15-46 ms after a blast of small debris -> contacts inside piles. Turn off collision (`CanCollide = false` or a no-collide group) on debris that is fading or being cleared; verify by toggling it in a profiled session (`roblox-physics` §5).
 - Meshed the visuals, Studio and load still heavy -> invisible collider Parts still cost (~3.3 KB per Part whatever its collision flags). Replace voxel colliders with a few coarse boxes/slabs or `Box`/`Hull` fidelity; small decor non-colliding. **StreamingEnabled doesn't replace cutting instances and collision.**
@@ -59,7 +60,7 @@ Frame time, memory, crashes, load time or streaming. With the Studio MCP, also l
 
 | Symptom | Check |
 |---|---|
-| Lag numbers from Studio | Solo vs server+client, window focus, ~20 Hz server, editor memory; confirm on a phone |
+| Lag numbers from Studio | Solo vs server+client, unfocused throttle (agent idle >30 s), ~20 Hz server, editor memory; confirm on a phone |
 | Crashes | Dashboard crash type/platform, memory over a long phone session, never-destroyed meshes/debris |
 | Memory grows | Player/Character destroy behavior, connections, runtime meshes held, caches never cleared |
 | A fix "should" help but doesn't | Benchmarked in the reporter's state? Worst frame from another system? Harness work inside the window? |
@@ -67,7 +68,7 @@ Frame time, memory, crashes, load time or streaming. With the Studio MCP, also l
 
 ## 1. Measuring right
 
-- Detect the Studio focus cap from inside the game: ~4 simulation steps per drawn frame when capped, ~1 when focused.
+- Detect the Studio throttle from inside the game: ~4 simulation steps per drawn frame when capped, ~1 at full rate.
 - Time physics yourself from `RunService.PreSimulation` to `PostSimulation`. On the server it reads ~0 when costly bodies are client-simulated, so log the client.
 - Unexplained stall: timestamp each frame stage (`PreRender`, `PreAnimation`, `PreSimulation`, `PostSimulation`, `Heartbeat`) and log `gcinfo()` and memory beside frame time. A gap with flat memory rules out Luau allocation; a one-frame jump of tens of MB points at script work. Keep logging past the trigger: the worst frame can come seconds later.
 - Custom labels: `debug.profilebegin`/`debug.profileend` (balanced, same thread), `debug.setmemorycategory` per long-lived thread; gate them behind a flag. The MicroProfiler Detailed view has search (Ctrl+F); Studio's Assistant or an MCP agent can read a paused capture, but treat its report as a lead (2026-11). <!-- temporal: 2026-11 -->
